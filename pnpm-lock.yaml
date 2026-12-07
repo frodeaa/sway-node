@@ -174,7 +174,7 @@ importers:
         version: 8.4.2
       z-schema:
         specifier: ^12.5.0
-        version: 12.5.0
+        version: 12.8.0
     devDependencies:
       '@biomejs/biome':
         specifier: 2.5.15
@@ -1478,8 +1478,8 @@ packages:
     resolution: {integrity: sha512-xYqdZFUK/VYazNl/oCDYN+3WloWQwMfZxBoiNt6qNyk+xfOdi598muWE42rNZFp1kNOiqW936q5RhUdnpqElSg==}
     engines: {node: '>=18'}
 
-  z-schema@12.5.0:
-    resolution: {integrity: sha512-lIz2pJ6jCzPbtRDEAKA0WYdTWllJFhu5ZGfki1oVmzNW4+spFgB5oc/Q8XgflroAsx2G9Trq+HI17vSNEUV3oA==}
+  z-schema@12.8.0:
+    resolution: {integrity: sha512-v5RHgJDpsGQsb8uxx373v8y471B3Ceof3NMhln3kRCIOlxgdOd1TKkBjsU1C9wSYgJ1uGn4BY4h38Ot1L+LCUw==}
     engines: {node: '>=22.0.0'}
     hasBin: true
 
@@ -2695,7 +2695,7 @@ snapshots:
 
   yoctocolors@2.2.0: {}
 
-  z-schema@12.5.0:
+  z-schema@12.8.0:
     dependencies:
       punycode: 2.3.1
       safe-regex2: 5.1.2
