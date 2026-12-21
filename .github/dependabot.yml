@@ -11,8 +11,8 @@ updates:
     cooldown:
       default-days: 15
       semver-major-days: 30
-      semver-minor-days: 15 
-      semver-patch-days: 15 
+      semver-minor-days: 15
+      semver-patch-days: 15
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
