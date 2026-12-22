@@ -35,5 +35,17 @@ npm install sway-node
 The documentation for this project can be found in [docs/README.md](docs/README.md), and the API documentation in
 [docs/API.md](docs/API.md).
 
+## Release
+
+Releases are explicit: bump `version` in `package.json` on your branch (feature branch or a dedicated one) and include
+it in the PR:
+
+```sh
+make bump-version              # patch, or BUMP=minor / BUMP=major
+```
+
+When merged to master, the release workflow (`make release`) publishes the package to npm and creates the GitHub
+release/tag `v<version>` with generated release notes.  If the tag already exists, nothing is released.
+
 [node-releases]: https://nodejs.org/en/about/previous-releases
 [swagger]: https://swagger.io/specification/v2/
