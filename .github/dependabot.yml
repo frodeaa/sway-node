@@ -4,11 +4,6 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
-    groups:
-      semantic-release:
-        patterns:
-          - "@semantic-release/*"
-          - "semantic-release"
     commit-message:
       prefix: fix
       prefix-development: chore

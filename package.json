@@ -1,6 +1,6 @@
 {
     "name": "sway-node",
-    "version": "0.0.0-development",
+    "version": "2.0.10",
     "description": "A library that simplifies Swagger integrations.",
     "main": "index.js",
     "types": "index.d.ts",
@@ -12,7 +12,6 @@
     "scripts": {
         "build": "echo",
         "lint": "biome check",
-        "semantic-release": "semantic-release",
         "test": "node --test 'test/**/test-*.js'"
     },
     "keywords": [
@@ -40,25 +39,11 @@
         "lib"
     ],
     "devDependencies": {
-        "@biomejs/biome": "2.5.15",
-        "@semantic-release/git": "11.0.1",
-        "@semantic-release/github": "12.0.11",
-        "semantic-release": "25.0.9"
+        "@biomejs/biome": "2.5.15"
     },
     "dependencies": {
         "js-yaml": "^5.5.0",
         "path-to-regexp": "^8.4.2",
         "z-schema": "^12.5.0"
-    },
-    "release": {
-        "branches": [
-            "master"
-        ],
-        "plugins": [
-            "@semantic-release/commit-analyzer",
-            "@semantic-release/release-notes-generator",
-            "@semantic-release/github",
-            "@semantic-release/npm"
-        ]
     }
 }
