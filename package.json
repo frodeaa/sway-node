@@ -39,7 +39,7 @@
         "lib"
     ],
     "devDependencies": {
-        "@biomejs/biome": "2.6.10"
+        "@biomejs/biome": "2.6.11"
     },
     "dependencies": {
         "js-yaml": "^5.5.0",
